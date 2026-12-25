@@ -1,0 +1,27 @@
+// Public facade for kxtract — 100% Pure-K ML web article, metadata, Markdown & clean HTML extractor.
+import .src.types;
+import .src.utils;
+import .src.weights;
+import .src.entities_data;
+import .src.forest;
+import .src.entities;
+import .src.stream;
+import .src.prune;
+import .src.dates;
+import .src.html_tree;
+import .src.metadata;
+import .src.author;
+import .src.features;
+import .src.doc_utils;
+import .src.doc_metadata;
+import .src.doc_byline;
+import .src.doc_cleanup;
+import .src.doc_data;
+import .src.doc_diagram;
+import .src.doc_equations;
+import .src.doc_notes;
+import .src.doc_table;
+import .src.doc_html;
+import .src.doc_discussions;
+import .src.document;
+import .src.extract;

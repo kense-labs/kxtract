@@ -1,0 +1,12 @@
+package {
+    name = "kxtract"
+    version = "0.1.0"
+    license = "MIT"
+    description = "100% Pure-K ML web article, metadata, Markdown, and clean HTML extractor (Webxtract v10.4 equivalent) with zero runtime dependencies and native formal verification."
+    edition = "2026"
+}
+toolchain { version = ">=0.8.3" }
+dependencies {}
+dev_dependencies {}
+build { entry = "src/cli.k" output = "build" }
+test { directory = "tests" }

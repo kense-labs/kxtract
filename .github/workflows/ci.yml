@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-test:
+    name: Formal Verify, Pure-K Tests & CLI Smoke (linux-x64)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PLATFORM: linux-x64
+      RELEASE_TAG: ci-dev
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run k verify, k test, release build, and CLI smoke tests
+        run: bash .github/release.sh

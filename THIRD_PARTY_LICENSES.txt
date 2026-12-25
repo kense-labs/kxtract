@@ -1,0 +1,7 @@
+Third-Party Licenses
+
+1. Webxtract (https://github.com/taehnkim/webxtract)
+   Copyright (c) 2026 Tae Kim
+   License: MIT License
+   Used for: v10.4 quantized 8-forest GBDT model architecture, binary checkpoint
+   weights (`src/weights.k`), and extraction feature / test specifications.
